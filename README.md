@@ -122,5 +122,7 @@ a third language means adding a directory, not restructuring anything.
 
 ## Licence
 
-[CC BY 4.0](LICENSE). Reuse it, adapt it, sell what you build with it. Keep
-the credit visible, as [`NOTICE`](NOTICE) explains.
+[CC BY-SA 4.0](LICENSE). Reuse it, adapt it, sell what you build with it,
+and share what you adapt on the same terms. Keep the credit visible, as
+[`NOTICE`](NOTICE) explains. Earlier versions keep the licence they were
+released under; `NOTICE` says which.
